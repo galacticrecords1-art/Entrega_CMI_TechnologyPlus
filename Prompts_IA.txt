@@ -1,0 +1,3 @@
+﻿Solicitud original: empresa technology plus venta de computadoras, laptos, teclados y accesorios informaticos.
+Solicitud: puedes darme todo el protecto ya echo.
+Especificación aplicada por el asistente: generar datos sintéticos reproducibles con semilla 42, claves válidas, precios y costos coherentes, fechas de 2023 a 2025, entregas, encuestas y capacitación. Validar conteos y agregados. No se afirma que esta especificación sea un prompt adicional enviado por el estudiante.

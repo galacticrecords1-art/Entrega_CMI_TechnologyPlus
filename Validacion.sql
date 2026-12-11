@@ -1,0 +1,12 @@
+﻿USE TechnologyPlusDB;
+SELECT 'Sucursal' Tabla, COUNT(*) Registros FROM dbo.Sucursal;
+SELECT 'Cliente' Tabla, COUNT(*) Registros FROM dbo.Cliente;
+SELECT 'Empleado' Tabla, COUNT(*) Registros FROM dbo.Empleado;
+SELECT 'Categoria' Tabla, COUNT(*) Registros FROM dbo.Categoria;
+SELECT 'Producto' Tabla, COUNT(*) Registros FROM dbo.Producto;
+SELECT 'Venta' Tabla, COUNT(*) Registros FROM dbo.Venta;
+SELECT 'DetalleVenta' Tabla, COUNT(*) Registros FROM dbo.DetalleVenta;
+SELECT 'Encuesta' Tabla, COUNT(*) Registros FROM dbo.Encuesta;
+SELECT 'Capacitacion' Tabla, COUNT(*) Registros FROM dbo.Capacitacion;
+SELECT YEAR(v.Fecha) Anio, SUM((d.Cantidad-d.Devuelto)*d.Precio) Ingresos, SUM((d.Cantidad-d.Devuelto)*d.Costo) Costo FROM Venta v JOIN DetalleVenta d ON v.VentaID=d.VentaID GROUP BY YEAR(v.Fecha);
+SELECT YEAR(Fecha) Anio, COUNT(*) Pedidos, SUM(CASE WHEN FechaEntrega<=FechaPrometida THEN 1 ELSE 0 END) Puntuales FROM Venta GROUP BY YEAR(Fecha);
